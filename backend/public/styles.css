@@ -1,0 +1,89 @@
+/* Warm Brown Theme CSS */
+:root {
+  --background: #f7f3ef;
+  --foreground: #2d2418;
+  --primary: #8b4513;
+  --primary-foreground: #f7f3ef;
+  --secondary: #d2b48c;
+  --accent: #daa520;
+  --muted: #e6dcc9;
+  --border: #d2b48c;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--background);
+  color: var(--foreground);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+h1, h2 {
+  color: var(--primary);
+}
+
+input, button {
+  width: 100%;
+  padding: 0.75rem;
+  margin: 0.5rem 0;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+
+button {
+  background: var(--primary);
+  color: var(--primary-foreground);
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #a0522d;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.chat-container {
+  width: 100%;
+  max-width: 600px;
+  height: 400px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-messages {
+  flex: 1;
+  padding: 1rem;
+  overflow-y: auto;
+  background: var(--muted);
+}
+
+.chat-input {
+  display: flex;
+  padding: 1rem;
+  background: white;
+}
+
+.chat-input input {
+  flex: 1;
+  margin-right: 0.5rem;
+}

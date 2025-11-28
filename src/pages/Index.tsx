@@ -1,0 +1,21 @@
+import Navigation from "@/components/Navigation";
+import Hero from "@/components/Hero";
+import Features from "@/components/Features";
+import MoodChart from "@/components/MoodChart";
+import HowItWorks from "@/components/HowItWorks";
+import CTA from "@/components/CTA";
+
+const Index = () => {
+  return (
+    <div className="min-h-screen">
+      <Navigation />
+      <Hero />
+      <Features />
+      <MoodChart />
+      <HowItWorks />
+      <CTA />
+    </div>
+  );
+};
+
+export default Index;
